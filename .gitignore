@@ -1,0 +1,13 @@
+# Ignore the virtual environment
+venv/
+.venv/
+
+# Ignore python cache files
+__pycache__/
+*.pyc
+
+# Ignore all data files completely
+data/
+
+# Ignore saved model weights (optional, but standard practice)
+models/*.txt
